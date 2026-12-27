@@ -6,6 +6,8 @@ Predicts whether a shopping website visit will end in a purchase.
 UCI Online Shoppers Purchasing Intention: 12,330 sessions (12,205 after removing duplicates).
 https://archive.ics.uci.edu/dataset/468/online+shoppers+purchasing+intention+dataset
 
+File used: online_shoppers_intention.csv (from the UCI zip)
+
 ## Steps
 Cleaning, exploratory analysis, feature engineering, class imbalance handling
 (class weights for Logistic Regression and Random Forest, PR-AUC for selection),
